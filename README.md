@@ -14,25 +14,23 @@
 
 ### MY Corner of Internet. My **[Portfolio Website](https://nikhilagarwalportfolio.vercel.app)**
 
-### 👨‍💻 More About Me
+### About Me
 
-- 🧑‍🎓&nbsp; Software Engineer and Developer  
-- 👉&nbsp; Currently building and learning **System Design**  
-- 🧿&nbsp; Focused on scalable and real-world applications  
-- 🤓&nbsp; Interested in **Machine Learning and Backend Systems**  
-- 🔭 &nbsp; I’m currently working on **[CultureLens](https://github.com/nikhilagarwal03/CultureLens)**
-- 📝 &nbsp; Checkout my [resume](https://drive.google.com/file/d/1sFHvFgIvRsBRpBlrrFqBLO7CdBGQRfYP/view?usp=sharing)
-- 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com/nikhilagarwal03?tab=repositories)
-- 📫 &nbsp; Feel free to ping me on [LinkedIn](https://www.linkedin.com/in/nikhilagaarwal/)
-- ♟️ &nbsp; I sometimes play [Chess](https://www.chess.com) during my free time.
-- 🤝 &nbsp; Open to collaborations 
-- 🤠 &nbsp; Check out my [Linktree](https://linktr.ee/nikhilagaarwal)
-- 🤜 &nbsp; Connect with me on [X/Twittter](https://x.com/nikhillhere)
+-  Software Engineer and Developer  
+-  Currently building and learning **System Design**  
+-  Focused on scalable and real-world applications  
+-  Also Interested in **Machine Learning and Backend Systems**  
+-  Most of my projects are available on [Github](https://github.com/nikhilagarwal03?tab=repositories)
+-  Feel free to ping me on [LinkedIn](https://www.linkedin.com/in/nikhilagaarwal/)
+-  I sometimes play [Chess](https://www.chess.com) during my free time.
+-  Open to collaborations 
+-  Check out my [Linktree](https://linktr.ee/nikhilagaarwal)
+-  Connect with me on [X/Twittter](https://x.com/nikhillhere)
 
 
 <br>
 
-### 🛠 Languages & Tools
+### Languages & Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,express,mongodb,redis,git,github,vercel,linux" />
@@ -51,7 +49,7 @@
 
 <br>
 
-### 🚀 Projects
+### Projects
 
 <table align="center" cellspacing="20">
 <tr>
@@ -93,7 +91,7 @@
 </tr>
 </table>
 
-### ✍️ Blogs
+###  Blogs
 
 📝 [Visit My Medium Page](https://medium.com/@agarwalnikhil909)
 
