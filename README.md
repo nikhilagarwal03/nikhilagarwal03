@@ -1,100 +1,59 @@
 <!-- PROFILE README -->
 
 <p align="center">
-  <img src="assets/image.jpg" height="400" width="700" />
+  <img src="assets/image.jpg" width="700" alt="Banner art made with Gemini" />
   <br/>
-  Above art is made using Gemini.
+  <sub>art made with gemini</sub>
 </p>
 
-<br>
+# hey, i'm nikhil
+
+i'm a software engineer who likes making things people can actually use. mostly backend, some machine learning, and lately a lot of system design. this is my little corner of the internet.
+
+[portfolio](https://nikhilagarwalportfolio.vercel.app) / [linkedin](https://www.linkedin.com/in/nikhilagaarwal/) / [x](https://x.com/nikhillhere) / [medium](https://medium.com/@agarwalnikhil909) 
+---
+
+## right now
+
+- learning system design by building things that have to hold up in the real world
+- poking around machine learning and backend systems
+- open to collaborations, so say hi if you've got something fun in mind
+
+## things i've made
+
+**[CultureLens](https://github.com/nikhilagarwal03/CultureLens)**
+an AI-powered cultural interpreter. [code](https://github.com/nikhilagarwal03/CultureLens) / [live](https://culturelensai.vercel.app)
+
+**[MindDump](https://github.com/nikhilagarwal03/Click-n-Color-Chrome-Extension)**
+MindDump is an experiment in making it easier to let everything out and figure out what matters. [code](https://github.com/nikhilagarwal03/MindDump) / [live](https://minddumpai.vercel.app)
+
+**[Click n Color](https://github.com/nikhilagarwal03/Click-n-Color-Chrome-Extension)**
+a chrome extension for picking colors quickly. [code](https://github.com/nikhilagarwal03/Click-n-Color-Chrome-Extension)
+
+**[Malware Detection ML](https://github.com/nikhilagarwal03/Malware-Analysis-Using-ML)**
+spots malicious files using machine learning models. [code](https://github.com/nikhilagarwal03/Malware-Analysis-Using-ML) / [live](https://malware-analysis-project.streamlit.app)
+
+
+
+the rest of the mess is on my [repositories page](https://github.com/nikhilagarwal03?tab=repositories).
+
+## what i build with
+
+python, javascript, typescript, react, next.js, node, express, mongodb, redis, linux. git and vercel hold it all together.
+
+## writing
+
+i write now and then on medium:
+
+- [the internet is global, but culture isn't: building culturelens](https://medium.com/@agarwalnikhil909/the-internet-is-global-but-culture-isnt-building-culturelens-016daef78f68)
+- [perspective: the other side of the same story](https://medium.com/@agarwalnikhil909/perspective-the-other-side-of-the-same-story-cb7bbd53c194)
+
+## other stuff
+
+i was on the technical core team of the organizing committee for [TEDxSMEC](https://www.tedxsmec.in.net/). and when i'm away from the keyboard, i'm probably losing a game of [chess](https://www.chess.com).
+
+---
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Roboto+mono&pause=1000&color=FFEDED&multiline=true&width=435&lines=Hello+There!!+I+am+Nikhil+Agarwal..." alt="Typing SVG" /></a>
+  <img src="https://komarev.com/ghpvc/?username=nikhilagarwal03&label=visitor+no.&color=4c4c4c&style=for-the-badge&base=0" alt="visitor count" />
 </p>
-
-### MY Corner of Internet. My **[Portfolio Website](https://nikhilagarwalportfolio.vercel.app)**
-
-### About Me
-
--  Software Engineer and Developer  
--  Currently building and learning **System Design**  
--  Focused on scalable and real-world applications  
--  Also Interested in **Machine Learning and Backend Systems**  
--  Most of my projects are available on [Github](https://github.com/nikhilagarwal03?tab=repositories)
--  Feel free to ping me on [LinkedIn](https://www.linkedin.com/in/nikhilagaarwal/)
--  I sometimes play [Chess](https://www.chess.com) during my free time.
--  Open to collaborations 
--  Check out my [Linktree](https://linktr.ee/nikhilagaarwal)
--  Connect with me on [X/Twittter](https://x.com/nikhillhere)
-
-
-<br>
-
-### Languages & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,express,mongodb,redis,git,github,vercel,linux" />
-</p>
-
-<br>
-
-<br>
-
-**TEDxSMEC** 
-
-- Was Part of TEDxSMEC and Technical core member of Organizing Commitee.
-  <a href="https://www.tedxsmec.in.net/">
-    <b>Check Out the Website.</b>
-  </a>
-
-<br>
-
-### Projects
-
-<table align="center" cellspacing="20">
-<tr>
-
-<td align="center" width="260">
-  <a href="https://github.com/nikhilagarwal03/CultureLens">
-    <img src="assets/logo_2.png" width="60"/><br/><br/>
-    <b>CultureLens</b>
-  </a>
-  <br/>
-  <sub>AI-powered cultural interpreter</sub>
-  <br/><br/>
-  <a href="https://github.com/nikhilagarwal03/CultureLens">Code</a> • 
-  <a href="https://culturelensai.vercel.app">Live</a>
-</td>
-
-<td align="center" width="260">
-  <a href="https://github.com/nikhilagarwal03/Malware-Analysis-Using-ML">
-    <b>Malware Detection ML</b>
-  </a>
-  <br/>
-  <sub>Identifies malicious files using ML models</sub>
-  <br/><br/>
-  <a href="https://github.com/nikhilagarwal03/Malware-Analysis-Using-ML">Code</a> • 
-  <a href="https://malware-analysis-project.streamlit.app">Live</a>
-</td>
-
-<td align="center" width="260">
-  <a href="https://github.com/nikhilagarwal03/Click-n-Color-Chrome-Extension">
-  <img src="assets/icon.png" width="60"/><br/><br/>
-    <b>Click n Color</b>
-  </a>
-  <br/>
-  <sub>Chrome extension for quick color picking</sub>
-  <br/><br/>
-  <a href="https://github.com/nikhilagarwal03/Click-n-Color-Chrome-Extension">Code</a>
-</td>
-
-</tr>
-</table>
-
-###  Blogs
-
-📝 [Visit My Medium Page](https://medium.com/@agarwalnikhil909)
-
-- [My Blog on Building CultureLens](https://medium.com/@agarwalnikhil909/the-internet-is-global-but-culture-isnt-building-culturelens-016daef78f68)
-
-- [My Blog on Perspective](https://medium.com/@agarwalnikhil909/perspective-the-other-side-of-the-same-story-cb7bbd53c194)
