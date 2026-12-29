@@ -27,6 +27,9 @@ an AI-powered cultural interpreter. [code](https://github.com/nikhilagarwal03/Cu
 **[Research Intelligence](https://github.com/nikhilagarwal03/Research-Intelligence)**
 RAG workbench for research papers and technical docs. [code](https://github.com/nikhilagarwal03/Research-Intelligence).
 
+**[Pack Manager](https://github.com/nikhilagarwal03/cube26-pck-0019-nikhilagarwal03/tree/nikhilagarwal03)**
+Warehouse Packing Verification. [code](https://github.com/nikhilagarwal03/cube26-pck-0019-nikhilagarwal03/tree/nikhilagarwal03).
+
 **[MindDump](https://github.com/nikhilagarwal03/Click-n-Color-Chrome-Extension)**
 MindDump is an experiment in making it easier to let everything out and figure out what matters. [code](https://github.com/nikhilagarwal03/MindDump) / [live](https://minddumpai.vercel.app)
 
