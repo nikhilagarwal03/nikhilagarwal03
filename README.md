@@ -24,6 +24,9 @@ i'm a software engineer who likes making things people can actually use. mostly 
 **[CultureLens](https://github.com/nikhilagarwal03/CultureLens)**
 an AI-powered cultural interpreter. [code](https://github.com/nikhilagarwal03/CultureLens) / [live](https://culturelensai.vercel.app)
 
+**[Research Intelligence](https://github.com/nikhilagarwal03/Research-Intelligence)**
+RAG workbench for research papers and technical docs. [code](https://github.com/nikhilagarwal03/Research-Intelligence).
+
 **[MindDump](https://github.com/nikhilagarwal03/Click-n-Color-Chrome-Extension)**
 MindDump is an experiment in making it easier to let everything out and figure out what matters. [code](https://github.com/nikhilagarwal03/MindDump) / [live](https://minddumpai.vercel.app)
 
